@@ -1,4 +1,4 @@
-# # :bulb: Tarifa eléctrica horaria # :bulb: 
+# Tarifa eléctrica horaria :bulb: 
 
 
 
