@@ -1,0 +1,3 @@
+Esta es la página principal de la Wiki para la **Práctica 1 - Web scraping** de la asignatura Tipología y Ciclo de Vida de los Datos del Máster Universitario en Ciencia de Datos de la UOC.
+
+En la barra lateral derecha, se puede consultar toda la documentación acerca de la práctica.
