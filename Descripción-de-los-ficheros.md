@@ -1,3 +1,10 @@
-* [Archivo robots.txt](https://tarifaluzhora.es/robots.txt) 
-* [Mapa del sitio web](https://tarifaluzhora.es/sitemap.xml)
-* Archivo PDF con las respuestas a las preguntas de la práctica.
+## Estructura del proyecto
+
+    .
+    ├── dataset                 # Final resulting dataset
+    ├── docs                    # Documentation files & result PDF with the required answers
+    ├── images                  # Image files for documentation
+    ├── src                     # Source files (`.ipynb` format)
+    ├── requirements.txt        # Libraries and dependencies
+    ├── LICENSE
+    └── README.md
