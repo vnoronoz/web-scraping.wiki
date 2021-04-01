@@ -1,3 +1,3 @@
-* [Carmelo León Suárez](https://github.com/cleons0)
+* Carmelo León Suárez - [cleons0 in Github](https://github.com/cleons0)
 
-* [Vanesa Navarro Oronoz](https://github.com/vnoronoz)
+* Vanesa Navarro Oronoz - [vnoronoz in Github](https://github.com/vnoronoz)
